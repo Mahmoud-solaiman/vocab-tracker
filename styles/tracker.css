@@ -1,0 +1,89 @@
+body {
+  font-family: Helvetica, sans-serif;
+}
+
+* {
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+.container {
+  width:100%;
+  height:100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3rem;
+}
+
+.add-section {
+  width:50%;
+  height: 100px;
+  padding-top:50px;
+  display:grid;
+  grid-template-columns: 1fr 80px;
+  gap:.5rem;
+}
+
+.add-field {
+  font-size:1.4rem;
+  padding: 0 .5em;
+  border-radius: 5px;
+}
+
+.add-section .add-btn {
+  color:#fff;
+  border-radius:5px;
+  border:none;
+  background-color:darkgreen;
+  font-size:1.4rem;
+  cursor:pointer;
+  transition: .15s linear;
+}
+
+.add-btn:hover {
+  opacity:.85;
+}
+
+.tracked-words {
+  font-size:2rem;
+  width:50%;
+  max-height:80vh;
+  overflow: auto;
+}
+
+.saved-word-container {
+  display:flex;
+  justify-content: space-between;
+  align-items: center;
+  padding:.4em;
+  border-radius: 10px;
+  cursor:pointer;
+  transition: .15s linear;
+}
+
+.saved-word-container:hover {
+  background-color: rgba(128, 128, 128, 0.25);
+}
+
+.saved-word-container:hover .delete-btn {
+  display: block;
+}
+
+.word {
+  font-weight:600;
+}
+
+.delete-btn {
+  display:none;
+  width:25px;
+  font-size:0;
+  border:none;
+  background:none;
+  cursor:pointer;
+}
+
+.delete-btn img {
+  width:100%;
+}
